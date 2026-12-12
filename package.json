@@ -1,0 +1,26 @@
+{
+  "name": "Luka-pair",
+  "main": "./index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "author": "Lukabrand",
+  "license": "MIT",
+  "dependencies": {
+    "@whiskeysockets/baileys": "7.0.2",
+    "body-parser": "*",
+    "dotenv": "*",
+    "express": "*",
+    "gifted-btns": "*",
+    "mongoose": "*",
+    "path": "*",
+    "pg": "*",
+    "pino": "*",
+    "qrcode": "*"
+  },
+  "engines": {
+    "node": "22.x"
+  }
+}
