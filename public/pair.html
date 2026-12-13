@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
   <title>LUKA-XMD | Pair Code Login</title>
   <meta name="description" content="Link your WhatsApp account to LUKA-XMD using a pair code. Fast, secure, and simple.">
-  <meta name="theme-color" content="#35c96f">
+  <meta name="theme-color" content="#7c3aed">
   <meta property="og:type" content="website">
   <meta property="og:title" content="LUKA-XMD | Pair Code Login">
   <meta property="og:description" content="Link your WhatsApp with LUKA-XMD using a pair code — no QR scan needed.">
@@ -29,12 +29,12 @@
     body::-webkit-scrollbar { display: none; }
 
     .gradient-text {
-      background: linear-gradient(135deg, #75e69a 0%, #818cf8 50%, #35c96f 100%);
+      background: linear-gradient(135deg, #c084fc 0%, #818cf8 50%, #7c3aed 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       background-clip: text;
     }
-    .gradient-bg { background: linear-gradient(135deg, #35c96f, #42d477); }
+    .gradient-bg { background: linear-gradient(135deg, #7c3aed, #9333ea); }
 
     .blob {
       position: fixed; border-radius: 50%;
@@ -57,10 +57,10 @@
       content: '';
       position: absolute; bottom: -2px; left: 0;
       width: 0; height: 2px;
-      background: linear-gradient(90deg, #75e69a, #35c96f);
+      background: linear-gradient(90deg, #c084fc, #7c3aed);
       transition: width 0.22s ease; border-radius: 2px;
     }
-    .nav-link:hover { color: #75e69a; }
+    .nav-link:hover { color: #c084fc; }
     .nav-link:hover::after { width: 100%; }
 
     .sidebar-link {
@@ -70,7 +70,7 @@
       font-size: 0.875rem; font-weight: 500;
       transition: background 0.18s ease, color 0.18s ease, transform 0.18s ease;
     }
-    .sidebar-link:hover { background: rgba(53,201,111,0.12); color: #75e69a; transform: translateX(4px); }
+    .sidebar-link:hover { background: rgba(124,58,237,0.12); color: #c084fc; transform: translateX(4px); }
     .sidebar-link i { width: 18px; text-align: center; font-size: 0.9rem; }
 
     #sidebar { transition: transform 0.3s cubic-bezier(0.4,0,0.2,1); }
@@ -85,8 +85,8 @@
       will-change: transform;
     }
     .btn:active { transform: scale(0.97) !important; }
-    .btn-primary { background: linear-gradient(135deg, #35c96f, #42d477); color: #fff; }
-    .btn-primary:hover { transform: translateY(-3px) scale(1.02); box-shadow: 0 12px 30px rgba(53,201,111,0.45); }
+    .btn-primary { background: linear-gradient(135deg, #7c3aed, #9333ea); color: #fff; }
+    .btn-primary:hover { transform: translateY(-3px) scale(1.02); box-shadow: 0 12px 30px rgba(124,58,237,0.45); }
     .btn-primary:disabled { opacity: 0.6; cursor: not-allowed; transform: none !important; box-shadow: none !important; }
     .btn-ghost { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1); color: #fff; }
     .btn-ghost:hover { transform: translateY(-2px); background: rgba(255,255,255,0.1); }
@@ -104,17 +104,17 @@
       color: #6b7280; font-size: 0.85rem; text-decoration: none;
       transition: background 0.2s, color 0.2s, transform 0.2s;
     }
-    .social-icon:hover { background: rgba(53,201,111,0.2); color: #75e69a; transform: translateY(-3px); }
+    .social-icon:hover { background: rgba(124,58,237,0.2); color: #c084fc; transform: translateY(-3px); }
 
     .footer-link { color: #6b7280; text-decoration: none; font-size: 0.85rem; display: flex; align-items: center; gap: 8px; transition: color 0.18s, transform 0.18s; }
-    .footer-link:hover { color: #75e69a; transform: translateX(4px); }
+    .footer-link:hover { color: #c084fc; transform: translateX(4px); }
     .divider-line { height: 1px; background: linear-gradient(90deg, transparent, rgba(255,255,255,0.07), transparent); }
 
     .card {
       background: rgba(15,15,26,0.95);
       border: 1px solid rgba(255,255,255,0.08);
       border-radius: 22px;
-      box-shadow: 0 24px 64px rgba(0,0,0,0.5), 0 0 0 1px rgba(53,201,111,0.08);
+      box-shadow: 0 24px 64px rgba(0,0,0,0.5), 0 0 0 1px rgba(124,58,237,0.08);
     }
 
     .input-field {
@@ -128,8 +128,8 @@
     .input-field::placeholder { color: #4b5563; }
     .input-field:focus {
       outline: none;
-      border-color: rgba(66,212,119,0.5);
-      box-shadow: 0 0 0 3px rgba(53,201,111,0.15);
+      border-color: rgba(168,85,247,0.5);
+      box-shadow: 0 0 0 3px rgba(124,58,237,0.15);
     }
 
     @keyframes shake {
@@ -151,18 +151,18 @@
 
     .code-display {
       font-size: 2rem; font-weight: 800; letter-spacing: 6px;
-      background: linear-gradient(135deg, #75e69a, #818cf8, #35c96f);
+      background: linear-gradient(135deg, #c084fc, #818cf8, #7c3aed);
       -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
     }
 
     .copy-btn {
       transition: transform 0.18s ease, background 0.18s ease;
-      background: rgba(53,201,111,0.15); border: 1px solid rgba(66,212,119,0.25);
-      border-radius: 10px; color: #75e69a;
+      background: rgba(124,58,237,0.15); border: 1px solid rgba(168,85,247,0.25);
+      border-radius: 10px; color: #c084fc;
       padding: 8px 18px; font-size: 0.8rem; font-weight: 600;
       cursor: pointer; display: flex; align-items: center; gap: 6px;
     }
-    .copy-btn:hover { background: rgba(53,201,111,0.28); transform: translateY(-2px); }
+    .copy-btn:hover { background: rgba(124,58,237,0.28); transform: translateY(-2px); }
     .copy-btn.copied { background: rgba(74,222,128,0.15); border-color: rgba(74,222,128,0.3); color: #4ade80; }
 
     .new-btn {
@@ -192,70 +192,41 @@
       width: 96px;
       height: 96px;
       padding: 6px;
-      border: 4px solid #42d477;
+      border: 4px solid #a855f7;
       border-radius: 50%;
       display: flex;
       align-items: center;
       justify-content: center;
-      background: rgba(66,212,119,0.08);
-      box-shadow: 0 0 0 5px rgba(66,212,119,0.12), 0 0 28px rgba(66,212,119,0.42);
+      background: rgba(168,85,247,0.08);
+      box-shadow: 0 0 0 5px rgba(168,85,247,0.12), 0 0 28px rgba(168,85,247,0.42);
     }
     .logo-ring img {
       width: 100%;
       height: 100%;
       border-radius: 50%;
       object-fit: cover;
-      border: 2px solid #a5f3bd;
+      border: 2px solid #d8b4fe;
     }
   
     .nav-logo-ring {
       width: 42px;
       height: 42px;
       padding: 3px;
-      border: 2px solid #42d477;
+      border: 2px solid #a855f7;
       border-radius: 50%;
       display: inline-flex;
       flex: 0 0 42px;
       align-items: center;
       justify-content: center;
-      box-shadow: 0 0 0 3px rgba(66,212,119,0.14), 0 0 16px rgba(66,212,119,0.38);
+      box-shadow: 0 0 0 3px rgba(168,85,247,0.14), 0 0 16px rgba(168,85,247,0.38);
     }
     .nav-logo-ring img {
       width: 100%;
       height: 100%;
       border-radius: 50%;
       object-fit: cover;
-      border: 1px solid #a5f3bd;
+      border: 1px solid #d8b4fe;
     }
-
-/* LUKA-XMD • Dark glassmorphism refresh */
-:root{color-scheme:dark;--accent:#42d477;--accent2:#24b963;--glass:rgba(255,255,255,.085);--glass-border:rgba(255,255,255,.14)}
-html{background:#101713!important;scroll-behavior:smooth}
-body{background:radial-gradient(ellipse at 76% 14%,rgba(53,201,111,.19),transparent 34%),radial-gradient(ellipse at 8% 76%,rgba(37,115,67,.20),transparent 38%),linear-gradient(135deg,#101412 0%,#1a211d 52%,#101713 100%)!important;color:#f5f7f5!important;min-height:100vh}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:linear-gradient(120deg,transparent 20%,rgba(82,190,112,.045) 48%,transparent 72%);backdrop-filter:saturate(115%)}
-.blob{filter:blur(85px)!important;opacity:.35!important}
-.nav-glass{background:rgba(18,24,20,.62)!important;border-bottom:1px solid rgba(255,255,255,.09)!important;backdrop-filter:blur(22px)!important;-webkit-backdrop-filter:blur(22px)!important;box-shadow:0 8px 32px rgba(0,0,0,.16)!important}
-.card,.feature-card{background:linear-gradient(145deg,rgba(255,255,255,.105),rgba(255,255,255,.045))!important;border:1px solid rgba(255,255,255,.15)!important;border-radius:26px!important;box-shadow:0 24px 65px rgba(0,0,0,.30),inset 0 1px 0 rgba(255,255,255,.08)!important;backdrop-filter:blur(22px)!important;-webkit-backdrop-filter:blur(22px)!important}
-.card{overflow:hidden}
-.btn-primary,.gradient-bg{background:linear-gradient(135deg,#43d477,#2fbd68)!important;color:#092013!important;box-shadow:0 10px 28px rgba(53,201,111,.22)!important}
-.btn-primary:hover{box-shadow:0 14px 34px rgba(53,201,111,.34)!important;filter:brightness(1.06)}
-.btn-ghost{background:rgba(255,255,255,.075)!important;border:1px solid rgba(255,255,255,.16)!important;backdrop-filter:blur(12px)!important}
-.gradient-text{background:linear-gradient(100deg,#f8fff9 8%,#8de9aa 52%,#42d477 100%)!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important}
-.logo-ring{border-color:#42d477!important;background:rgba(66,212,119,.09)!important;box-shadow:0 0 0 5px rgba(66,212,119,.10),0 0 30px rgba(66,212,119,.28)!important}
-.logo-ring img,.nav-logo-ring img{border-color:rgba(150,245,178,.65)!important}
-.nav-logo-ring{border-color:#42d477!important;box-shadow:0 0 0 3px rgba(66,212,119,.12),0 0 16px rgba(66,212,119,.25)!important}
-.sidebar-link:hover{background:rgba(66,212,119,.12)!important;color:#8de9aa!important}
-.social-icon{background:rgba(255,255,255,.055)!important;border-color:rgba(255,255,255,.12)!important}
-.social-icon:hover{background:rgba(66,212,119,.16)!important;color:#8de9aa!important}
-input,select,textarea{background:rgba(5,12,8,.36)!important;border:1px solid rgba(255,255,255,.16)!important;border-radius:13px!important;color:#fff!important;backdrop-filter:blur(12px)!important}
-input:focus,select:focus,textarea:focus{outline:none!important;border-color:rgba(66,212,119,.75)!important;box-shadow:0 0 0 3px rgba(66,212,119,.12)!important}
-footer{background:rgba(7,13,9,.40)!important;backdrop-filter:blur(18px)!important;border-top:1px solid rgba(255,255,255,.07)!important}
-#sidebar{background:rgba(13,20,15,.94)!important;backdrop-filter:blur(24px)!important;border-color:rgba(255,255,255,.10)!important}
-#sidebarOverlay{backdrop-filter:blur(4px)}
-.divider-line{background:linear-gradient(90deg,transparent,rgba(255,255,255,.15),transparent)!important}
-[data-anim]{will-change:transform,opacity}
-@media(max-width:640px){.card{border-radius:22px!important}.logo-ring{width:84px;height:84px}.btn{border-radius:999px!important}}
-
 </style>
 </head>
 <body>
@@ -265,7 +236,7 @@ footer{background:rgba(7,13,9,.40)!important;backdrop-filter:blur(18px)!importan
   <nav class="nav-glass sticky top-0 z-50">
     <div class="max-w-6xl mx-auto px-5 h-12 flex items-center justify-between">
       <a href="/" class="flex items-center gap-3 no-underline">
-        <span class="nav-logo-ring"><img src="https://files.catbox.moe/idb53w.png" alt="LUKA" class="w-8 h-8 rounded-full border border-purple-500/50 object-cover" style="transition:box-shadow 0.2s;" onmouseover="this.style.boxShadow='0 0 14px rgba(66,212,119,0.6)'" onmouseout="this.style.boxShadow='none'"></span>
+        <span class="nav-logo-ring"><img src="https://files.catbox.moe/idb53w.png" alt="LUKA" class="w-8 h-8 rounded-full border border-purple-500/50 object-cover" style="transition:box-shadow 0.2s;" onmouseover="this.style.boxShadow='0 0 14px rgba(168,85,247,0.6)'" onmouseout="this.style.boxShadow='none'"></span>
         <span class="text-base font-bold gradient-text">LUKA-XMD</span>
       </a>
       <div class="hidden md:flex items-center gap-7">
@@ -286,7 +257,7 @@ footer{background:rgba(7,13,9,.40)!important;backdrop-filter:blur(18px)!importan
   </nav>
 
   <div id="sidebarOverlay" class="fixed inset-0 z-40 bg-black/60 opacity-0 pointer-events-none"></div>
-  <aside id="sidebar" class="fixed top-0 left-0 z-50 h-full w-72 bg-[#101713] border-r border-white/6 flex flex-col pt-5 pb-8 transform -translate-x-full rounded-r-3xl">
+  <aside id="sidebar" class="fixed top-0 left-0 z-50 h-full w-72 bg-[#0a0a14] border-r border-white/6 flex flex-col pt-5 pb-8 transform -translate-x-full rounded-r-3xl">
     <div class="flex items-center justify-between px-5 mb-6">
       <a href="/" class="flex items-center gap-2.5 no-underline">
         <img src="https://files.catbox.moe/idb53w.png" alt="LUKA" class="w-8 h-8 rounded-full border border-purple-500/50 object-cover">
@@ -298,7 +269,7 @@ footer{background:rgba(7,13,9,.40)!important;backdrop-filter:blur(18px)!importan
     </div>
     <div class="px-3 flex-1 space-y-1">
       <a href="/" class="sidebar-link"><i class="fas fa-home"></i> Home</a>
-      <a href="/pair" class="sidebar-link" style="background:rgba(53,201,111,0.1);color:#75e69a;"><i class="fas fa-link"></i> Pair Code</a>
+      <a href="/pair" class="sidebar-link" style="background:rgba(124,58,237,0.1);color:#c084fc;"><i class="fas fa-link"></i> Pair Code</a>
       <a href="/qr" class="sidebar-link"><i class="fas fa-qrcode"></i> QR Code</a>
       <a href="https://github.com/Lukabrand/LUKA-XMD" target="_blank" class="sidebar-link"><i class="fab fa-github"></i> Source Code</a>
       <a href="https://t.me/Lukabrand" target="_blank" class="sidebar-link"><i class="fab fa-telegram"></i> Support</a>
@@ -316,8 +287,8 @@ footer{background:rgba(7,13,9,.40)!important;backdrop-filter:blur(18px)!importan
         <div class="text-center mb-8" data-anim="fade-up">
           <div class="flex justify-center mb-4">
             <div class="relative logo-ring">
-              <img src="https://files.catbox.moe/idb53w.png" alt="ATASSA" class="w-20 h-20 rounded-full border-2 border-purple-500/60 object-cover" style="box-shadow:0 0 0 6px rgba(53,201,111,0.1),0 0 30px rgba(53,201,111,0.25);">
-              <span class="absolute -bottom-1 -right-1 w-6 h-6 bg-[#101713] rounded-full border border-purple-500/40 flex items-center justify-center">
+              <img src="https://files.catbox.moe/idb53w.png" alt="ATASSA" class="w-20 h-20 rounded-full border-2 border-purple-500/60 object-cover" style="box-shadow:0 0 0 6px rgba(124,58,237,0.1),0 0 30px rgba(124,58,237,0.25);">
+              <span class="absolute -bottom-1 -right-1 w-6 h-6 bg-[#0a0a14] rounded-full border border-purple-500/40 flex items-center justify-center">
                 <i class="fas fa-link text-purple-400 text-xs"></i>
               </span>
             </div>
@@ -352,7 +323,7 @@ footer{background:rgba(7,13,9,.40)!important;backdrop-filter:blur(18px)!importan
               <div class="flex rounded-xl overflow-hidden border border-white/10 bg-white/[0.03]">
                 <button type="button" id="typeLong" onclick="selectType('long')"
                   class="flex-1 py-2.5 text-xs font-semibold flex items-center justify-center gap-1.5 transition-all duration-200"
-                  style="background:linear-gradient(135deg,#35c96f,#42d477);color:#fff;">
+                  style="background:linear-gradient(135deg,#7c3aed,#9333ea);color:#fff;">
                   <i class="fas fa-file-code text-xs"></i> Long
                 </button>
 
@@ -375,29 +346,29 @@ footer{background:rgba(7,13,9,.40)!important;backdrop-filter:blur(18px)!importan
               </span>
             </button>
 
-<div class="card mt-4 p-3 sm:p-3" data-anim="fade-up" style="border-color:rgba(53,201,111,0.28);background:rgba(15,15,26,0.95);">
+<div class="card mt-4 p-3 sm:p-3" data-anim="fade-up" style="border-color:rgba(124,58,237,0.28);background:rgba(15,15,26,0.95);">
   <h2 class="text-sm font-bold gradient-text mb-3 flex items-center gap-2">
     <span class="w-5 h-5 rounded-full bg-purple-500/15 border border-purple-500/30 text-purple-300 flex items-center justify-center flex-shrink-0 text-xs"><i class="fas fa-info-circle"></i></span>
     How to link with pair code
   </h2>
   <ol class="space-y-2">
-    <li class="flex items-start gap-2 rounded-lg p-3" style="background:rgba(53,201,111,0.08);border:1px solid rgba(53,201,111,0.24);">
+    <li class="flex items-start gap-2 rounded-lg p-3" style="background:rgba(124,58,237,0.08);border:1px solid rgba(124,58,237,0.24);">
       <span class="w-6 h-6 flex-shrink-0 rounded-full gradient-bg text-white text-xs font-bold flex items-center justify-center">1</span>
       <p class="text-gray-300 text-sm leading-snug">Enter your WhatsApp number above</p>
     </li>
-    <li class="flex items-start gap-2 rounded-lg p-3" style="background:rgba(53,201,111,0.08);border:1px solid rgba(53,201,111,0.24);">
+    <li class="flex items-start gap-2 rounded-lg p-3" style="background:rgba(124,58,237,0.08);border:1px solid rgba(124,58,237,0.24);">
       <span class="w-6 h-6 flex-shrink-0 rounded-full gradient-bg text-white text-xs font-bold flex items-center justify-center">2</span>
       <p class="text-gray-300 text-sm leading-snug">Click <strong class="text-white">GET PAIR CODE</strong> and wait for the code</p>
     </li>
-    <li class="flex items-start gap-2 rounded-lg p-3" style="background:rgba(53,201,111,0.08);border:1px solid rgba(53,201,111,0.24);">
+    <li class="flex items-start gap-2 rounded-lg p-3" style="background:rgba(124,58,237,0.08);border:1px solid rgba(124,58,237,0.24);">
       <span class="w-6 h-6 flex-shrink-0 rounded-full gradient-bg text-white text-xs font-bold flex items-center justify-center">3</span>
       <p class="text-gray-300 text-sm leading-snug">Open WhatsApp → <strong class="text-purple-300">Settings → Linked Devices → Link a Device</strong></p>
     </li>
-    <li class="flex items-start gap-2 rounded-lg p-3" style="background:rgba(53,201,111,0.08);border:1px solid rgba(53,201,111,0.24);">
+    <li class="flex items-start gap-2 rounded-lg p-3" style="background:rgba(124,58,237,0.08);border:1px solid rgba(124,58,237,0.24);">
       <span class="w-6 h-6 flex-shrink-0 rounded-full gradient-bg text-white text-xs font-bold flex items-center justify-center">4</span>
       <p class="text-gray-300 text-sm leading-snug">Tap <strong class="text-white">"Link with phone number instead"</strong> and enter the 8-digit code</p>
     </li>
-    <li class="flex items-start gap-2 rounded-lg p-3" style="background:rgba(53,201,111,0.08);border:1px solid rgba(53,201,111,0.24);">
+    <li class="flex items-start gap-2 rounded-lg p-3" style="background:rgba(124,58,237,0.08);border:1px solid rgba(124,58,237,0.24);">
       <span class="w-6 h-6 flex-shrink-0 rounded-full gradient-bg text-white text-xs font-bold flex items-center justify-center">5</span>
       <p class="text-gray-300 text-sm leading-snug">Your session ID will be sent via WhatsApp <span class="text-green-400">✅</span></p>
     </li>
@@ -408,7 +379,7 @@ footer{background:rgba(7,13,9,.40)!important;backdrop-filter:blur(18px)!importan
 
             <div class="mt-5 pt-5 border-t border-white/6 flex items-center justify-center gap-3">
               <span class="text-gray-600 text-xs">Prefer QR?</span>
-              <a href="/qr" class="text-purple-400 text-xs font-medium no-underline flex items-center gap-1" style="transition:color 0.18s;" onmouseover="this.style.color='#75e69a'" onmouseout="this.style.color='#42d477'">
+              <a href="/qr" class="text-purple-400 text-xs font-medium no-underline flex items-center gap-1" style="transition:color 0.18s;" onmouseover="this.style.color='#c084fc'" onmouseout="this.style.color='#a855f7'">
                 <i class="fas fa-qrcode text-xs"></i> Scan QR Code instead
               </a>
             </div>
@@ -442,7 +413,7 @@ footer{background:rgba(7,13,9,.40)!important;backdrop-filter:blur(18px)!importan
             </div>
 
             <div class="mt-5 pt-5 border-t border-white/6 text-center">
-              <a href="/" class="text-gray-500 text-xs no-underline flex items-center justify-center gap-1.5" style="transition:color 0.18s;" onmouseover="this.style.color='#75e69a'" onmouseout="this.style.color='#6b7280'">
+              <a href="/" class="text-gray-500 text-xs no-underline flex items-center justify-center gap-1.5" style="transition:color 0.18s;" onmouseover="this.style.color='#c084fc'" onmouseout="this.style.color='#6b7280'">
                 <i class="fas fa-arrow-left text-xs"></i> Back to Home
               </a>
             </div>
@@ -467,14 +438,14 @@ footer{background:rgba(7,13,9,.40)!important;backdrop-filter:blur(18px)!importan
     </section>
 
     <div class="divider-line"></div>
-    <footer class="py-8 px-5 bg-[#0b100d]">
+    <footer class="py-8 px-5 bg-[#040408]">
       <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
         <a href="/" class="flex items-center gap-2 no-underline">
           <img src="https://files.catbox.moe/idb53w.png" alt="LUKA" class="w-6 h-6 rounded-full border border-purple-500/40 object-cover">
           <span class="text-xs font-bold gradient-text">LUKA-XMD</span>
         </a>
         <p class="text-gray-700 text-xs text-center">
-          &copy; <span id="yr"></span> LUKA-XMD &mdash; ʙᴜɪʟᴛ ʙʏ <a href="https://github.com/Lukabrand" target="_blank" class="text-purple-400 no-underline font-medium" style="transition:color 0.18s;" onmouseover="this.style.color='#75e69a'" onmouseout="this.style.color='#42d477'">ʟᴜᴋᴀʙʀᴀɴᴅ</a>
+          &copy; <span id="yr"></span> LUKA-XMD &mdash; ʙᴜɪʟᴛ ʙʏ <a href="https://github.com/Lukabrand" target="_blank" class="text-purple-400 no-underline font-medium" style="transition:color 0.18s;" onmouseover="this.style.color='#c084fc'" onmouseout="this.style.color='#a855f7'">ʟᴜᴋᴀʙʀᴀɴᴅ</a>
         </p>
         <div class="flex gap-2">
           <a href="https://github.com/Lukabrand/LUKA-XMD" target="_blank" class="social-icon"><i class="fab fa-github"></i></a>
@@ -540,12 +511,12 @@ footer{background:rgba(7,13,9,.40)!important;backdrop-filter:blur(18px)!importan
       const shortBtn = document.getElementById('typeShort');
       const longBtn  = document.getElementById('typeLong');
       if (type === 'short') {
-        shortBtn.style.background = 'linear-gradient(135deg,#35c96f,#42d477)';
+        shortBtn.style.background = 'linear-gradient(135deg,#7c3aed,#9333ea)';
         shortBtn.style.color = '#fff';
         longBtn.style.background = 'transparent';
         longBtn.style.color = '#6b7280';
       } else {
-        longBtn.style.background = 'linear-gradient(135deg,#35c96f,#42d477)';
+        longBtn.style.background = 'linear-gradient(135deg,#7c3aed,#9333ea)';
         longBtn.style.color = '#fff';
         shortBtn.style.background = 'transparent';
         shortBtn.style.color = '#6b7280';
